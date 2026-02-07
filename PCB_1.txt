@@ -1,0 +1,67 @@
+Warning: Width correction constrained.  The width correction value must be in the range of [0.000001 mm; 0.199999 mm] for the current design rules.
+Plotted to 'C:\Users\bhara\OneDrive\Desktop\pcb_des\pcb1\Soil_moist_pcb2\Soil_moist_pcb2-F_Cu.gbr'.
+Plotted to 'C:\Users\bhara\OneDrive\Desktop\pcb_des\pcb1\Soil_moist_pcb2\Soil_moist_pcb2-B_Cu.gbr'.
+Plotted to 'C:\Users\bhara\OneDrive\Desktop\pcb_des\pcb1\Soil_moist_pcb2\Soil_moist_pcb2-F_Paste.gbr'.
+Plotted to 'C:\Users\bhara\OneDrive\Desktop\pcb_des\pcb1\Soil_moist_pcb2\Soil_moist_pcb2-B_Paste.gbr'.
+Plotted to 'C:\Users\bhara\OneDrive\Desktop\pcb_des\pcb1\Soil_moist_pcb2\Soil_moist_pcb2-F_Silkscreen.gbr'.
+Plotted to 'C:\Users\bhara\OneDrive\Desktop\pcb_des\pcb1\Soil_moist_pcb2\Soil_moist_pcb2-B_Silkscreen.gbr'.
+Plotted to 'C:\Users\bhara\OneDrive\Desktop\pcb_des\pcb1\Soil_moist_pcb2\Soil_moist_pcb2-F_Mask.gbr'.
+Plotted to 'C:\Users\bhara\OneDrive\Desktop\pcb_des\pcb1\Soil_moist_pcb2\Soil_moist_pcb2-B_Mask.gbr'.
+Plotted to 'C:\Users\bhara\OneDrive\Desktop\pcb_des\pcb1\Soil_moist_pcb2\Soil_moist_pcb2-Edge_Cuts.gbr'.
+Created Gerber job file 'C:\Users\bhara\OneDrive\Desktop\pcb_des\pcb1\Soil_moist_pcb2\Soil_moist_pcb2-job.gbrjob'.
+Plotted to 'C:\Users\bhara\OneDrive\Desktop\pcb_des\pcb1\Soil_moist_pcb2\Soil_moist_pcb2-F_Cu.gbr'.
+Plotted to 'C:\Users\bhara\OneDrive\Desktop\pcb_des\pcb1\Soil_moist_pcb2\Soil_moist_pcb2-B_Cu.gbr'.
+Plotted to 'C:\Users\bhara\OneDrive\Desktop\pcb_des\pcb1\Soil_moist_pcb2\Soil_moist_pcb2-F_Paste.gbr'.
+Plotted to 'C:\Users\bhara\OneDrive\Desktop\pcb_des\pcb1\Soil_moist_pcb2\Soil_moist_pcb2-B_Paste.gbr'.
+Plotted to 'C:\Users\bhara\OneDrive\Desktop\pcb_des\pcb1\Soil_moist_pcb2\Soil_moist_pcb2-F_Silkscreen.gbr'.
+Plotted to 'C:\Users\bhara\OneDrive\Desktop\pcb_des\pcb1\Soil_moist_pcb2\Soil_moist_pcb2-B_Silkscreen.gbr'.
+Plotted to 'C:\Users\bhara\OneDrive\Desktop\pcb_des\pcb1\Soil_moist_pcb2\Soil_moist_pcb2-F_Mask.gbr'.
+Plotted to 'C:\Users\bhara\OneDrive\Desktop\pcb_des\pcb1\Soil_moist_pcb2\Soil_moist_pcb2-B_Mask.gbr'.
+Plotted to 'C:\Users\bhara\OneDrive\Desktop\pcb_des\pcb1\Soil_moist_pcb2\Soil_moist_pcb2-Edge_Cuts.gbr'.
+Created Gerber job file 'C:\Users\bhara\OneDrive\Desktop\pcb_des\pcb1\Soil_moist_pcb2\Soil_moist_pcb2-job.gbrjob'.
+Plotted to 'C:\Users\bhara\OneDrive\Desktop\pcb_des\pcb1\Soil_moist_pcb2\Soil_moist_pcb2-F_Cu.gbr'.
+Plotted to 'C:\Users\bhara\OneDrive\Desktop\pcb_des\pcb1\Soil_moist_pcb2\Soil_moist_pcb2-B_Cu.gbr'.
+Plotted to 'C:\Users\bhara\OneDrive\Desktop\pcb_des\pcb1\Soil_moist_pcb2\Soil_moist_pcb2-F_Paste.gbr'.
+Plotted to 'C:\Users\bhara\OneDrive\Desktop\pcb_des\pcb1\Soil_moist_pcb2\Soil_moist_pcb2-B_Paste.gbr'.
+Plotted to 'C:\Users\bhara\OneDrive\Desktop\pcb_des\pcb1\Soil_moist_pcb2\Soil_moist_pcb2-F_Silkscreen.gbr'.
+Plotted to 'C:\Users\bhara\OneDrive\Desktop\pcb_des\pcb1\Soil_moist_pcb2\Soil_moist_pcb2-B_Silkscreen.gbr'.
+Plotted to 'C:\Users\bhara\OneDrive\Desktop\pcb_des\pcb1\Soil_moist_pcb2\Soil_moist_pcb2-F_Mask.gbr'.
+Plotted to 'C:\Users\bhara\OneDrive\Desktop\pcb_des\pcb1\Soil_moist_pcb2\Soil_moist_pcb2-B_Mask.gbr'.
+Plotted to 'C:\Users\bhara\OneDrive\Desktop\pcb_des\pcb1\Soil_moist_pcb2\Soil_moist_pcb2-Edge_Cuts.gbr'.
+Created Gerber job file 'C:\Users\bhara\OneDrive\Desktop\pcb_des\pcb1\Soil_moist_pcb2\Soil_moist_pcb2-job.gbrjob'.
+Plotted to 'C:\Users\bhara\OneDrive\Desktop\pcb_des\pcb1\Soil_moist_pcb2\Soil_moist_pcb2-F_Cu.gbr'.
+Plotted to 'C:\Users\bhara\OneDrive\Desktop\pcb_des\pcb1\Soil_moist_pcb2\Soil_moist_pcb2-B_Cu.gbr'.
+Plotted to 'C:\Users\bhara\OneDrive\Desktop\pcb_des\pcb1\Soil_moist_pcb2\Soil_moist_pcb2-F_Paste.gbr'.
+Plotted to 'C:\Users\bhara\OneDrive\Desktop\pcb_des\pcb1\Soil_moist_pcb2\Soil_moist_pcb2-B_Paste.gbr'.
+Plotted to 'C:\Users\bhara\OneDrive\Desktop\pcb_des\pcb1\Soil_moist_pcb2\Soil_moist_pcb2-F_Silkscreen.gbr'.
+Plotted to 'C:\Users\bhara\OneDrive\Desktop\pcb_des\pcb1\Soil_moist_pcb2\Soil_moist_pcb2-B_Silkscreen.gbr'.
+Plotted to 'C:\Users\bhara\OneDrive\Desktop\pcb_des\pcb1\Soil_moist_pcb2\Soil_moist_pcb2-F_Mask.gbr'.
+Plotted to 'C:\Users\bhara\OneDrive\Desktop\pcb_des\pcb1\Soil_moist_pcb2\Soil_moist_pcb2-B_Mask.gbr'.
+Plotted to 'C:\Users\bhara\OneDrive\Desktop\pcb_des\pcb1\Soil_moist_pcb2\Soil_moist_pcb2-Edge_Cuts.gbr'.
+Created Gerber job file 'C:\Users\bhara\OneDrive\Desktop\pcb_des\pcb1\Soil_moist_pcb2\Soil_moist_pcb2-job.gbrjob'.
+Plotted to 'C:\Users\bhara\OneDrive\Desktop\pcb_des\pcb1\Soil_moist_pcb2\Soil_moist_pcb2-F_Cu.gbr'.
+Plotted to 'C:\Users\bhara\OneDrive\Desktop\pcb_des\pcb1\Soil_moist_pcb2\Soil_moist_pcb2-B_Cu.gbr'.
+Plotted to 'C:\Users\bhara\OneDrive\Desktop\pcb_des\pcb1\Soil_moist_pcb2\Soil_moist_pcb2-F_Paste.gbr'.
+Plotted to 'C:\Users\bhara\OneDrive\Desktop\pcb_des\pcb1\Soil_moist_pcb2\Soil_moist_pcb2-B_Paste.gbr'.
+Plotted to 'C:\Users\bhara\OneDrive\Desktop\pcb_des\pcb1\Soil_moist_pcb2\Soil_moist_pcb2-F_Silkscreen.gbr'.
+Plotted to 'C:\Users\bhara\OneDrive\Desktop\pcb_des\pcb1\Soil_moist_pcb2\Soil_moist_pcb2-B_Silkscreen.gbr'.
+Plotted to 'C:\Users\bhara\OneDrive\Desktop\pcb_des\pcb1\Soil_moist_pcb2\Soil_moist_pcb2-F_Mask.gbr'.
+Plotted to 'C:\Users\bhara\OneDrive\Desktop\pcb_des\pcb1\Soil_moist_pcb2\Soil_moist_pcb2-B_Mask.gbr'.
+Plotted to 'C:\Users\bhara\OneDrive\Desktop\pcb_des\pcb1\Soil_moist_pcb2\Soil_moist_pcb2-Edge_Cuts.gbr'.
+Created Gerber job file 'C:\Users\bhara\OneDrive\Desktop\pcb_des\pcb1\Soil_moist_pcb2\Soil_moist_pcb2-job.gbrjob'.
+Plotted to 'C:\Users\bhara\OneDrive\Desktop\pcb_des\pcb1\Soil_moist_pcb2\Soil_moist_pcb2-F_Cu.gbr'.
+Plotted to 'C:\Users\bhara\OneDrive\Desktop\pcb_des\pcb1\Soil_moist_pcb2\Soil_moist_pcb2-B_Cu.gbr'.
+Plotted to 'C:\Users\bhara\OneDrive\Desktop\pcb_des\pcb1\Soil_moist_pcb2\Soil_moist_pcb2-F_Paste.gbr'.
+Plotted to 'C:\Users\bhara\OneDrive\Desktop\pcb_des\pcb1\Soil_moist_pcb2\Soil_moist_pcb2-B_Paste.gbr'.
+Plotted to 'C:\Users\bhara\OneDrive\Desktop\pcb_des\pcb1\Soil_moist_pcb2\Soil_moist_pcb2-F_Silkscreen.gbr'.
+Plotted to 'C:\Users\bhara\OneDrive\Desktop\pcb_des\pcb1\Soil_moist_pcb2\Soil_moist_pcb2-B_Silkscreen.gbr'.
+Plotted to 'C:\Users\bhara\OneDrive\Desktop\pcb_des\pcb1\Soil_moist_pcb2\Soil_moist_pcb2-F_Mask.gbr'.
+Plotted to 'C:\Users\bhara\OneDrive\Desktop\pcb_des\pcb1\Soil_moist_pcb2\Soil_moist_pcb2-B_Mask.gbr'.
+Plotted to 'C:\Users\bhara\OneDrive\Desktop\pcb_des\pcb1\Soil_moist_pcb2\Soil_moist_pcb2-Edge_Cuts.gbr'.
+Created Gerber job file 'C:\Users\bhara\OneDrive\Desktop\pcb_des\pcb1\Soil_moist_pcb2\Soil_moist_pcb2-job.gbrjob'.
+Info: Done.
+Info: Done.
+Info: Done.
+Info: Done.
+Info: Done.
+Info: Done.
